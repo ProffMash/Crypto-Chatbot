@@ -1,0 +1,4 @@
+flask           # optional, for a tiny web UI
+pycoingecko     # optional, for live data
+nltk            # optional, for simple NLP
+pytest          # optional, for tests

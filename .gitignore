@@ -1,0 +1,23 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+
+# optional local secrets or runtime files
+secrets.json
+instance/
+
+# logs
+*.log
